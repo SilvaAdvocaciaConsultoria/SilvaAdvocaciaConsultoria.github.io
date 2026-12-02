@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:da Silva;Fabiano;Francisco;Dr.;
+FN:Dr. Fabiano Francisco da Silva
+ORG:Silva Advocacia & Consultoria Jurídica
+TITLE:Advogado - OAB/SP 359.143
+TEL;TYPE=CELL,VOICE:+5519974052868
+EMAIL;TYPE=INTERNET,WORK:drfabiano.juridico@gmail.com
+URL:https://silvaadvocaciaconsultoria.github.io/
+NOTE:Atendimento digital em todo o Brasil. Presencial em Campinas/SP.
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/fabianosilva.adv
+X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/fabianofrancisco.adv/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/fabiano-francisco-da-silva-50ab571b8/
+END:VCARD
